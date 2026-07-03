@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta Tags -->
+<title>FUN RUN 5K - PCM 2026 Official Website</title>
+<meta name="title" content="FUN RUN 5K - PCM 2026 Official Website" />
+<meta name="description" content="Nikmati sensasi lari santai sejauh 5 kilometer dengan rute epik di sepanjang tepian Kawasan Batang Agam, Kota Payakumbuh" />
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://pcm.funsport.id/" />
+<meta property="og:title" content="FUN RUN 5K - PCM 2026 Official Website" />
+<meta property="og:description" content="Nikmati sensasi lari santai sejauh 5 kilometer dengan rute epik di sepanjang tepian Kawasan Batang Agam, Kota Payakumbuh" />
+<meta property="og:image" content="https://i.ibb.co.com/N2RP3H6S/Payakumbuh-Creative-m-ARTket-logo.png" />
+
+<!-- X (Twitter) -->
+<meta property="twitter:card" content="summary_large_image" />
+<meta property="twitter:url" content="https://pcm.funsport.id/" />
+<meta property="twitter:title" content="FUN RUN 5K - PCM 2026 Official Website" />
+<meta property="twitter:description" content="Nikmati sensasi lari santai sejauh 5 kilometer dengan rute epik di sepanjang tepian Kawasan Batang Agam, Kota Payakumbuh" />
+<meta property="twitter:image" content="https://i.ibb.co.com/N2RP3H6S/Payakumbuh-Creative-m-ARTket-logo.png" />
+  
+  
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome CDN for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Montserrat & Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        pcm: {
+                            dark: '#0a0e1a', // Dark background from poster
+                            blue: '#00c6ff',  // Bright cyan from PCM logo
+                            green: '#a3f62c', // Bright green from PCM logo
+                            accent: '#4f46e5' // Purple accent
+                        },
+                        fun: {
+                            yellow: '#ffbd00', // Yellow from Fun Sport logo
+                            orange: '#ff5e00'  // Orange from Fun Sport logo
+                        }
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "linear-gradient(to bottom, rgba(10, 14, 26, 0.7), rgba(10, 14, 26, 0.9)), url('Payakumbuh Creative mARTket poster.png')", // Background image reference
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for gradient text and specific elements */
+        .text-gradient-pcm {
+            background: linear-gradient(to right, #a3f62c, #00c6ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .text-gradient-fun {
+            background: linear-gradient(to right, #ffbd00, #ff5e00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glow-effect {
+            box-shadow: 0 0 15px rgba(0, 198, 255, 0.5);
+        }
+        /* Ensure iframe is responsive */
+        .iframe-container {
+            position: relative;
+            overflow: hidden;
+            padding-top: 56.25%; /* Default aspect ratio, will be overridden */
+            height: auto;
+        }
+        .iframe-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+    </style>
+</head>
+<body class="bg-pcm-dark text-white font-sans">
+
+    <!-- NAVBAR -->
+    <nav class="fixed w-full z-50 bg-pcm-dark/90 backdrop-blur-md border-b border-white/10">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- Logos -->
+            <div class="flex items-center space-x-4">
+                <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgY2WhRtW3RBqq3NwqKSBUnjfcVC55RpN9jrsCGGZqQNGwjmcUxx0iCMbNjCNhaM4ZTVB4rqVfEfxGWYArHmE3lE0HckbS1KVkZ-165y8sCMWYwRCNBHMJBry0n656PkL4kBSusdMVFb_3XZfjN_6WgxPlQ3ZTFc5UAY5AvK_J93Ao1jW4nsr0n1X_Ufg=s1600" alt="Fun Sport Logo" class="h-10 md:h-12"> <!-- Ganti dengan path logo Fun Sport -->
+                <div class="h-8 w-px bg-white/30"></div>
+                <img src="https://i.ibb.co.com/N2RP3H6S/Payakumbuh-Creative-m-ARTket-logo.png" alt="PCM 2026 Logo" class="h-10 md:h-12 rounded-md"> <!-- Ganti dengan path logo PCM -->
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-8 font-semibold uppercase tracking-wider text-sm">
+                <a href="#beranda" class="hover:text-pcm-green transition text-pcm-blue">Beranda</a>
+                <a href="#tentang" class="hover:text-pcm-green transition">Tentang</a>
+                <a href="#kategori" class="hover:text-pcm-green transition">Kategori & Benefit</a>
+                <a href="#daftar" class="px-6 py-2 bg-gradient-to-r from-pcm-green to-pcm-blue text-pcm-dark font-bold rounded-full hover:glow-effect transition transform hover:scale-105">
+                    Daftar Sekarang
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-white focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu Links -->
+        <div id="mobile-menu" class="hidden md:hidden bg-pcm-dark/95 pb-4 px-4 text-center uppercase font-semibold">
+            <a href="#beranda" class="block py-2 hover:text-pcm-green mobile-link">Beranda</a>
+            <a href="#tentang" class="block py-2 hover:text-pcm-green mobile-link">Tentang</a>
+            <a href="#kategori" class="block py-2 hover:text-pcm-green mobile-link">Kategori & Benefit</a>
+            <a href="#daftar" class="block py-2 mt-2 bg-gradient-to-r from-pcm-green to-pcm-blue text-pcm-dark rounded-full mobile-link">Daftar Sekarang</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="beranda" class="min-h-screen flex items-center justify-center pt-20 bg-hero-pattern bg-cover bg-center relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-pcm-dark"></div>
+        <div class="container mx-auto px-4 z-10 text-center">
+            <h2 class="text-xl md:text-2xl font-semibold mb-2 tracking-[0.2em] text-pcm-green uppercase">Payakumbuh Creative mARTket</h2>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-heading font-black mb-4 leading-tight">
+                <span class="text-white">FUN RUN</span> <span class="text-gradient-pcm">5K</span>
+                <br>PCM 2026
+            </h1>
+            <p class="text-lg md:text-2xl mb-8 text-gray-300 max-w-2xl mx-auto">
+                Menuju Payakumbuh Futuris: Youth, Health, and mARTket.
+            </p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4 mb-12 text-lg font-semibold">
+                <div class="flex items-center bg-white/10 px-6 py-3 rounded-full backdrop-blur-sm border border-pcm-blue/30">
+                    <i class="far fa-calendar-alt mr-3 text-pcm-green"></i>
+                    <span>Sabtu, 8 Agustus 2026</span>
+                </div>
+                <div class="flex items-center bg-white/10 px-6 py-3 rounded-full backdrop-blur-sm border border-pcm-blue/30">
+                    <i class="fas fa-map-marker-alt mr-3 text-fun-yellow"></i>
+                    <span>Kawasan Batang Agam, Payakumbuh</span>
+                </div>
+            </div>
+
+            <a href="#daftar" class="inline-block px-10 py-4 bg-gradient-to-r from-fun-orange via-fun-yellow to-pcm-green text-pcm-dark font-heading font-black text-xl rounded-full shadow-lg hover:shadow-pcm-green/50 transition-all duration-300 transform hover:-translate-y-1">
+                AMBIL BAGIAN SEKARANG! <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- TENTANG SECTION -->
+    <section id="tentang" class="py-20 relative overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute top-0 left-0 w-64 h-64 bg-pcm-blue/20 rounded-full filter blur-3xl -z-10 opacity-50 animate-pulse"></div>
+        <div class="absolute bottom-0 right-0 w-64 h-64 bg-fun-yellow/20 rounded-full filter blur-3xl -z-10 opacity-50 animate-pulse"></div>
+
+        <div class="container mx-auto px-4 flex flex-col lg:flex-row items-center gap-12">
+            <div class="lg:w-1/2 order-2 lg:order-1">
+                <h3 class="text-pcm-green font-semibold tracking-wider uppercase mb-2">Tentang Event</h3>
+                <h2 class="text-3xl md:text-5xl font-heading font-bold mb-6">
+                    Lebih Dari Sekedar Lari, <br>Ini <span class="text-gradient-pcm">Festival!</span>
+                </h2>
+                <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                    Halo Runners! Selamat datang di FUN RUN 5K PCM 2026. Ini bukan sekadar lomba lari biasa.
+                </p>
+                <p class="text-gray-300 text-lg leading-relaxed mb-8">
+                    Nikmati sensasi lari santai sejauh 5 kilometer dengan rute epik di sepanjang tepian <strong>Kawasan Batang Agam, Kota Payakumbuh</strong>. Rasakan paduan unik antara semangat olahraga dan <em>creative vibes</em> futuristik khas festival ekonomi kreatif tahun ini. Siapkan dirimu untuk pengalaman visual yang memukau dan kesempatan membawa pulang total hadiah podium senilai jutaan rupiah!
+                </p>
+                <div class="flex gap-4">
+                    <div class="text-center p-4 bg-white/5 rounded-xl border border-white/10">
+                        <i class="fas fa-route text-3xl text-pcm-blue mb-2"></i>
+                        <h4 class="font-bold">5K Rute Epik</h4>
+                    </div>
+                    <div class="text-center p-4 bg-white/5 rounded-xl border border-white/10">
+                        <i class="fas fa-lightbulb text-3xl text-pcm-green mb-2"></i>
+                        <h4 class="font-bold">Creative Vibes</h4>
+                    </div>
+                    <div class="text-center p-4 bg-white/5 rounded-xl border border-white/10">
+                        <i class="fas fa-trophy text-3xl text-fun-yellow mb-2"></i>
+                        <h4 class="font-bold">Hadiah Jutaan</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:w-1/2 order-1 lg:order-2 relative group">
+                 <!-- Placeholder for an event image, using the poster for now as a visual filler -->
+                <div class="relative rounded-2xl overflow-hidden shadow-2xl glow-effect border-2 border-white/20">
+                    <img src="https://i.ibb.co.com/5XYcsW5t/Payakumbuh-Creative-m-ARTket-poster.png" alt="Suasana Event PCM" class="w-full object-cover transform group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-pcm-dark/80 to-transparent"></div>
+                    <div class="absolute bottom-4 left-4">
+                        <p class="text-xl font-heading font-bold">One Festival, Many Experiences</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KATEGORI & BENEFIT SECTION -->
+    <section id="kategori" class="py-20 bg-pcm-dark/50 relative">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h3 class="text-pcm-blue font-semibold tracking-wider uppercase mb-2">Pendaftaran</h3>
+                <h2 class="text-3xl md:text-5xl font-heading font-bold">Kategori & <span class="text-gradient-fun">Benefit</span></h2>
+            </div>
+
+            <!-- Pricing Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto mb-20">
+                <!-- Category: Pelajar -->
+                <div class="bg-white/5 border-2 border-pcm-green/50 rounded-3xl p-8 hover:bg-white/10 transition duration-300 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 bg-pcm-green text-pcm-dark text-xs font-bold px-3 py-1 rounded-bl-lg uppercase">Best Value</div>
+                    <h3 class="text-2xl font-heading font-bold mb-4 text-pcm-green">5K Pelajar</h3>
+                    <div class="flex items-baseline mb-6">
+                        <span class="text-4xl font-black text-white">Rp150.000</span>
+                    </div>
+                    <ul class="text-gray-300 space-y-3 mb-8 text-sm">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pcm-green mr-2"></i> Syarat: Wajib Upload Kartu Pelajar</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pcm-green mr-2"></i> Full Race Pack</li>
+                    </ul>
+                    <a href="#daftar" class="block w-full text-center py-3 rounded-xl bg-pcm-green text-pcm-dark font-bold hover:shadow-lg hover:shadow-pcm-green/30 transition">Pilih Kategori Ini</a>
+                </div>
+
+                <!-- Category: Umum -->
+                <div class="bg-gradient-to-b from-pcm-blue/20 to-white/5 border-2 border-pcm-blue rounded-3xl p-8 transform md:-translate-y-4 shadow-xl shadow-pcm-blue/20 relative overflow-hidden z-10">
+                    <div class="absolute top-0 left-1/2 transform -translate-x-1/2 bg-pcm-blue text-pcm-dark text-sm font-bold px-6 py-1 rounded-b-lg uppercase whitespace-nowrap">Paling Populer</div>
+                    <h3 class="text-3xl font-heading font-bold mb-4 text-pcm-blue mt-4">5K Umum</h3>
+                    <div class="flex items-baseline mb-6">
+                        <span class="text-5xl font-black text-white">Rp175.000</span>
+                    </div>
+                    <ul class="text-gray-300 space-y-3 mb-8">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pcm-blue mr-2"></i> Terbuka untuk semua usia</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pcm-blue mr-2"></i> Full Race Pack</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pcm-blue mr-2"></i> Kesempatan Podium</li>
+                    </ul>
+                    <a href="#daftar" class="block w-full text-center py-4 rounded-xl bg-pcm-blue text-pcm-dark font-bold text-lg hover:shadow-lg hover:shadow-pcm-blue/40 transition">Pilih Kategori Ini</a>
+                </div>
+
+                <!-- Category: Master -->
+                <div class="bg-white/5 border-2 border-fun-yellow/50 rounded-3xl p-8 hover:bg-white/10 transition duration-300 relative overflow-hidden">
+                     <h3 class="text-2xl font-heading font-bold mb-4 text-fun-yellow">5K Master</h3>
+                    <div class="flex items-baseline mb-6">
+                        <span class="text-4xl font-black text-white">Rp220.000</span>
+                    </div>
+                    <ul class="text-gray-300 space-y-3 mb-8 text-sm">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-fun-yellow mr-2"></i> Kategori Usia Khusus</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-fun-yellow mr-2"></i> Full Race Pack Premium</li>
+                    </ul>
+                    <a href="#daftar" class="block w-full text-center py-3 rounded-xl bg-fun-yellow text-pcm-dark font-bold hover:shadow-lg hover:shadow-fun-yellow/30 transition">Pilih Kategori Ini</a>
+                </div>
+            </div>
+
+            <!-- Benefits List -->
+             <div class="bg-white/5 rounded-3xl p-8 md:p-12 border border-white/10 max-w-5xl mx-auto">
+                <h3 class="text-3xl font-heading font-bold text-center mb-10">Race Pack & Fasilitas Runners</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-y-10 gap-x-6 text-center">
+                    <!-- Benefit Item -->
+                    <div class="flex flex-col items-center group">
+                        <div class="w-20 h-20 bg-pcm-blue/20 rounded-full flex items-center justify-center mb-4 group-hover:bg-pcm-blue/40 transition">
+                            <i class="fas fa-tshirt text-4xl text-pcm-blue"></i>
+                        </div>
+                        <h4 class="font-bold text-lg">Jersey Eksklusif PCM 2026</h4>
+                    </div>
+                    <!-- Benefit Item -->
+                    <div class="flex flex-col items-center group">
+                        <div class="w-20 h-20 bg-pcm-green/20 rounded-full flex items-center justify-center mb-4 group-hover:bg-pcm-green/40 transition">
+                            <i class="fas fa-hashtag text-4xl text-pcm-green"></i>
+                        </div>
+                        <h4 class="font-bold text-lg">Nomor Dada (BIB)</h4>
+                    </div>
+                    <!-- Benefit Item -->
+                    <div class="flex flex-col items-center group">
+                        <div class="w-20 h-20 bg-fun-yellow/20 rounded-full flex items-center justify-center mb-4 group-hover:bg-fun-yellow/40 transition">
+                            <i class="fas fa-medal text-4xl text-fun-yellow"></i>
+                        </div>
+                        <h4 class="font-bold text-lg">Medali Finisher</h4>
+                    </div>
+                    <!-- Benefit Item -->
+                    <div class="flex flex-col items-center group">
+                        <div class="w-20 h-20 bg-fun-orange/20 rounded-full flex items-center justify-center mb-4 group-hover:bg-fun-orange/40 transition">
+                            <i class="fas fa-tint text-4xl text-fun-orange"></i>
+                        </div>
+                        <h4 class="font-bold text-lg">Refreshment & Waterstation</h4>
+                    </div>
+                    <!-- Benefit Item -->
+                    <div class="flex flex-col items-center group col-span-2 md:col-span-1">
+                        <div class="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-white/20 transition">
+                            <i class="fas fa-gift text-4xl text-white"></i>
+                        </div>
+                        <h4 class="font-bold text-lg">Produk Sponsor</h4>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- REGISTRATION FORM SECTION -->
+    <section id="daftar" class="py-20 bg-gradient-to-b from-pcm-dark to-pcm-blue/10">
+        <div class="container mx-auto px-4">
+             <div class="text-center mb-12">
+                <h3 class="text-fun-yellow font-semibold tracking-wider uppercase mb-2">Amankan Slotmu</h3>
+                <h2 class="text-3xl md:text-5xl font-heading font-bold text-white">Formulir <span class="text-gradient-pcm">Pendaftaran</span></h2>
+                <p class="text-gray-300 mt-4 max-w-2xl mx-auto">Silakan isi data diri Anda dengan lengkap dan benar. Data Anda aman dan hanya digunakan untuk keperluan manajemen event & asuransi peserta.</p>
+            </div>
+
+            <!-- Google Form Embed Container -->
+            <div class="w-full max-w-4xl mx-auto bg-white rounded-2xl shadow-2xl overflow-hidden">
+                <!-- 
+                    NOTE: The provided iframe has a fixed height of 2644px. 
+                    I've set the container height to 2700px to ensure no internal scrollbar appears 
+                    on the iframe itself, providing a smoother experience on the main page.
+                    On mobile, this will result in a long page scroll, which is expected for forms.
+                -->
+                <div style="height: 2700px;" class="w-full relative">
+                    <iframe 
+                        src="https://docs.google.com/forms/d/e/1FAIpQLSfbgCZsVB-j66JFT5K3ErRWLG4u2FrtckAjMVm0LieGo5wjkg/viewform?embedded=true" 
+                        class="absolute inset-0 w-full h-full border-none"
+                        allowfullscreen>
+                        Loading…
+                    </iframe>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-pcm-dark py-10 border-t border-white/10">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <!-- Logos in Footer -->
+                 <div class="flex items-center space-x-6 opacity-80 grayscale hover:grayscale-0 transition">
+                    <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgY2WhRtW3RBqq3NwqKSBUnjfcVC55RpN9jrsCGGZqQNGwjmcUxx0iCMbNjCNhaM4ZTVB4rqVfEfxGWYArHmE3lE0HckbS1KVkZ-165y8sCMWYwRCNBHMJBry0n656PkL4kBSusdMVFb_3XZfjN_6WgxPlQ3ZTFc5UAY5AvK_J93Ao1jW4nsr0n1X_Ufg=s1600" alt="Fun Sport Logo" class="h-16"> <!-- Ganti dengan path logo Fun Sport -->
+                    <div class="h-12 w-px bg-white/30"></div>
+                    <img src="https://i.ibb.co.com/N2RP3H6S/Payakumbuh-Creative-m-ARTket-logo.png" alt="PCM 2026 Logo" class="h-16 rounded-md"> <!-- Ganti dengan path logo PCM -->
+                </div>
+
+                <div class="text-center md:text-right text-gray-400 text-sm">
+                    <p class="font-bold text-white text-lg mb-2">ORGANIZED BY: PAJACOMBO LAB</p>
+                    <p class="mb-1">SUPPORTED BY: PEMERINTAH KOTA PAYAKUMBUH</p>
+                    <p>© 2026 Fun Sport Indonesia x PCM. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu Toggle -->
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
